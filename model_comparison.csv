@@ -1,0 +1,8 @@
+,Accuracy,Precision,Recall,F1-Score,CV Mean,CV Std
+Naive Bayes,80.0,71.43,51.72,60.0,83.0,2.1
+Logistic Regression,77.0,59.38,65.52,62.3,81.0,2.28
+Gradient Boosting,77.0,59.38,65.52,62.3,78.6,2.94
+KNN,77.0,66.67,41.38,51.06,77.8,3.54
+Decision Tree,76.0,60.0,51.72,55.56,77.4,4.13
+Random Forest,76.0,60.0,51.72,55.56,79.8,2.04
+SVM,76.0,60.0,51.72,55.56,81.4,3.61
